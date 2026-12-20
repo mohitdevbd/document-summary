@@ -4,6 +4,21 @@
 
 Preview a trade document review screen with structured LC fields, key dates and follow-up actions.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/document-summary/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/document-summary/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Document Summary — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/document-summary.jpg)](https://mohitdevbd.github.io/mohitdevbd/document-summary/)
+
+## Case study · Designing a review step for trade documents
+
+**The challenge**  
+A reviewer needs to see the LC reference, amount and follow-up actions together before deciding what to check in a source document.
+
+**Design decisions**  
+I used a fixed response to develop the review layout independently of document extraction. That keeps every field and action reproducible during design reviews.
+
+**What you can verify**  
+The sample shows SAMPLE-LC-001, USD 1,125 and an order for 500 units. The follow-up asks the reviewer to verify quantity. No uploaded content is analyzed.
+
 ## Inspect the sample summary
 
 1. Choose [sample-document.png](./sample-document.png) in the file picker.
