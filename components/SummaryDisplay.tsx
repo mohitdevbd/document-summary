@@ -358,7 +358,7 @@ const SummaryDisplay: React.FC<SummaryDisplayProps> = ({ data, generationTime })
       <footer className="text-center text-xs text-slate-400 pt-4 flex items-center justify-center space-x-3">
         <div className="flex items-center space-x-1">
            <SparklesIcon className="w-3 h-3" />
-           <span>Developed by Demo Studio</span>
+           <span>Developed by Sample Studio</span>
         </div>
         {generationTime && (
           <>
